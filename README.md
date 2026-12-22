@@ -11,3 +11,4 @@ Three recommendation system projects unified under a single Streamlit app:
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+> **Note:** `women fashion/` images are omitted from the repository to keep browser uploads fast; Fashion similarity scores still run via `embeddings.npy` and `image_paths.npy`.
